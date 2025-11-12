@@ -1,0 +1,8 @@
+ body { background: linear-gradient(to right, #e3f2fd, #bbdefb); }
+h1 { color: #1a237e; text-align: center; font-family: 'Poppins', sans-serif; }
+button { background: #2196f3; color: #fff; border: none; border-radius: 12px; padding: 10px 20px; cursor: pointer; }
+p { font-size: 17px; color: #424242; line-height: 1.8; }
+a:hover { color: #0d47a1; text-decoration: none; font-weight: bold; }
+h1 { color: #333; text-align: center; }
+p { font-size: 30px; line-height: 1.6; }
+a:hover { color: red; text-decoration: underline; }
